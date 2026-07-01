@@ -1,0 +1,6 @@
+config.json
+tracker.db
+__pycache__/
+*.pyc
+*.pyo
+.claude/
